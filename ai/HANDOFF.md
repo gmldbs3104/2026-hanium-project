@@ -476,7 +476,7 @@ SFR-004C(획 그룹핑) → SFR-005C(채점) 흐름입니다. **실사용자 필
 >
 > ✅ **재정정(2026-08-11 `ab9de5a`)** — `ai_adapters`가 `analyze_canvas_writing`을 "추가 제공" 함수로
 > 노출하고 백엔드 `routes/handwriting.py`가 직접 호출한다. 위 ⛔ 문단은 2026-08-06~11 사이에만 참이었다.
-> 상세: [DATA_FLOW.md](../DATA_FLOW.md) §8-A.
+> 상세: [DATA_FLOW.md](../docs/DATA_FLOW.md) §8-A.
 
 > ✅ **재정정(2026-08-11, `ab9de5a`)** — 위 정정도 이제 낡았습니다. `ai_adapters.py`가
 > `analyze_canvas_writing`을 "추가 제공" 함수로 노출하고, `routes/handwriting.py`의
@@ -484,7 +484,7 @@ SFR-004C(획 그룹핑) → SFR-005C(채점) 흐름입니다. **실사용자 필
 > **삭제**됐습니다. 단, 공식 3함수 계약(`lstm_refine_grouping`·`lstm_analyze_stroke_order`)의
 > 시그니처는 안 바꿨으므로 스텁 2개는 여전히 존재합니다 — **스텁을 고친 게 아니라 계약 밖에서
 > 우회 연결한 것**입니다. 이 문단은 두 번 뒤집혔으니, 상태를 볼 때는 항상 근거 커밋·날짜를
-> 같이 적으세요. 상세: [DATA_FLOW.md](../DATA_FLOW.md) §8-A, [../CLAUDE.md](../CLAUDE.md) 아키텍처 절.
+> 같이 적으세요. 상세: [DATA_FLOW.md](../docs/DATA_FLOW.md) §8-A, [../CLAUDE.md](../CLAUDE.md) 아키텍처 절.
 
 ### 4.6 캔버스 모드의 한계 (정직하게 기록)
 

@@ -196,7 +196,7 @@ The `POST /api/v1/auth/login` endpoint creates or updates a user record in Postg
 거부 글자(0점)도 들어갑니다.
 
 > 2026-08-17 재검증: AI 유닛테스트 34개 통과, 서버를 띄운 상태에서 캔버스·이미지 파이프라인
-> E2E(로그인→분석→피드백) 둘 다 통과. 상세 근거는 [CHANGES_2026-08-17.md](CHANGES_2026-08-17.md).
+> E2E(로그인→분석→피드백) 둘 다 통과. 상세 근거는 [CHANGES_2026-08-17.md](docs/CHANGES_2026-08-17.md).
 > 2026-10-08 재검증: AI 128 · 백엔드 7 · Flutter 51 테스트 통과, 서버 스모크(analyze→group) 통과.
 > 2026-10-29 재검증(`0156b3d`): AI 128 · 백엔드 7 통과. Flutter는 49 통과 · **4 실패** —
 > `widget_test.dart` 2건(테스트가 Firebase를 초기화하지 않은 채 `useMockApi = false`로 돌아
@@ -205,7 +205,7 @@ The `POST /api/v1/auth/login` endpoint creates or updates a user record in Postg
 > (iPad Pro 11 규격)에서 **자모음 'ㄱ' 1회** E2E 통과 — `item_scores`에 `획순 100 · 모양 100 ·
 > 짜임새 None · 배치 None`이 저장됨. 한 글자·문장 실기기 확인은 아직 안 했다.
 
-> 값 흐름 전체 대조와 남은 불일치 목록은 **[DATA_FLOW.md](DATA_FLOW.md)** 가 단일 출처입니다.
+> 값 흐름 전체 대조와 남은 불일치 목록은 **[DATA_FLOW.md](docs/DATA_FLOW.md)** 가 단일 출처입니다.
 
 ## Branch Strategy
 

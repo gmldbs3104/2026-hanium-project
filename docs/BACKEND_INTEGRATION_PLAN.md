@@ -7,7 +7,7 @@
 
 > ⚠️ **낡음(2026-08-19 확인)** — 이 문서는 2026-07-25 시점 스냅샷이며, 아래 "최우선 수정 항목"의
 > 상당수는 이후 이미 해결됐습니다(예: CORS는 `backend/app/main.py`에 이미 설정돼 있고,
-> `useMockApi`도 이미 `false`). 지금 상태는 [`CLAUDE.md`](CLAUDE.md)와
+> `useMockApi`도 이미 `false`). 지금 상태는 [`CLAUDE.md`](../CLAUDE.md)와
 > [`DATA_FLOW.md`](DATA_FLOW.md), [`CHANGES_2026-08-17.md`](CHANGES_2026-08-17.md)를 참고하세요.
 > 이 문서는 과거 계약 불일치 목록의 기록으로만 남겨둡니다.
 

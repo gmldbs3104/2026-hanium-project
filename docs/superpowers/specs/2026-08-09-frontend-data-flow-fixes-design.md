@@ -2,7 +2,7 @@
 
 > 작성일: 2026-08-09
 > 대상: `frontend/lib/features/image_mode/`, `frontend/lib/features/canvas_mode/`, `frontend/lib/features/feedback/`, `frontend/lib/shared/services/api_client.dart`
-> 관련: [DATA_FLOW.md](../../../DATA_FLOW.md) §4 "반드시 고쳐야 하는 불일치" 4·5·6·7번 (프론트 담당 항목)
+> 관련: [DATA_FLOW.md](../../DATA_FLOW.md) §4 "반드시 고쳐야 하는 불일치" 4·5·6·7번 (프론트 담당 항목)
 > 범위: 3번(캔버스 글자 미전달)·8~11번(§5, 백엔드 담당)은 이번 작업 범위 밖.
 
 ## 1. 배경

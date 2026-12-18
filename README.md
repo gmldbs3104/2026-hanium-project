@@ -1,3 +1,5 @@
+<img src="docs/images/banner.jpg" alt="AI 손글씨 교정 플랫폼 — 학습 효율성을 높이는 필기 혁명">
+
 # 두둥실 — AI 손글씨 교정 플랫폼
 **학습 효율성을 높이는 필기 혁명** · 2026 한이음 드림업 프로젝트
 
@@ -54,9 +56,30 @@
 
 ## ⚙️ 프로젝트 설계도
 
-| 로그인 | 실전(이미지) 모드 | 결과 확인 및 저장 |
-| :---: | :---: | :---: |
-| <img src="docs/images/flow_login.png" width="250"> | <img src="docs/images/flow_image_mode.png" width="250"> | <img src="docs/images/flow_result_save.png" width="250"> |
+> 서비스 흐름도·구성도·유스케이스·ERD는 설계 단계(제작설계서) 산출물입니다. 이후 구현에서 캔버스 획순 분석은 LSTM 대신 표준 템플릿과의 기하 비교로 바뀌었고, Firebase Firestore 동기화는 구현하지 않았습니다.
+
+### 서비스 흐름도
+<img src="docs/images/design_service_flow.png" width="800">
+
+### 서비스 구성도 · 유스케이스
+| 서비스 구성도 | 유스케이스 |
+| :---: | :---: |
+| <img src="docs/images/design_service_structure.png" width="300"> | <img src="docs/images/design_usecase.jpg" width="550"> |
+
+### 메뉴 구성도
+<img src="docs/images/design_menu.png" width="800">
+
+### ERD
+<img src="docs/images/design_erd.png" width="700">
+
+### 기능 흐름도
+| 로그인 | 결과 확인 및 저장 |
+| :---: | :---: |
+| <img src="docs/images/flow_login.png" width="250"> | <img src="docs/images/flow_result_save.png" width="250"> |
+
+| 실전(이미지) 모드 분석 | 캔버스 모드 채점 |
+| :---: | :---: |
+| <img src="docs/images/flow_image_pipeline.png" width="400"> | <img src="docs/images/flow_canvas_pipeline.png" width="450"> |
 
 <br>
 
@@ -171,7 +194,7 @@ Base URL: `/api/v1` · 인증이 필요한 API는 `Authorization: Bearer <Fireba
 
 ## 🚀 실행 방법
 
-처음 설치할 때는 자동 설치 스크립트를 사용합니다. 자세한 내용은 [SETUP.md](SETUP.md)를 참고하세요.
+처음 설치할 때는 자동 설치 스크립트를 사용합니다. 자세한 내용은 [SETUP.md](docs/SETUP.md)를 참고하세요.
 
 ```bash
 # Windows
