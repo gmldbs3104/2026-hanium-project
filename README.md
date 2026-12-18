@@ -33,7 +33,7 @@
 
 ## 🧑‍💻 팀원 구성
 
-| 주희윤 | 이지우 | 이름 |
+| 주희윤 | 이지우 | 김은찬 |
 | :---: | :---: | :---: |
 | [@gmldbs3104](https://github.com/gmldbs3104) | [@zzziwoo0120](https://github.com/zzziwoo0120) | [@eunchan98](https://github.com/eunchan98) |
 
@@ -197,6 +197,6 @@ flutter run -d chrome --web-port=5000
 
 ## 🧑‍💻 역할 분담
 
-- 주희윤: 백엔드, AI 통합
+- 김은찬: AI 개발
 - 이지우: 프론트엔드
-- 이름: AI
+- 주희윤: 백엔드
